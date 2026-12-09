@@ -1488,6 +1488,38 @@ header.v2-nav-wrapper.is-scrolled {
   max-width: 680px;
 }
 
+.v2-timeline-bullets {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 680px;
+}
+
+.v2-timeline-bullet-item {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.v2-timeline-bullet-item::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent-champagne);
+  font-weight: 700;
+}
+
+.v2-timeline-bullet-item strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
 .v2-timeline-case-btn {
   display: inline-flex;
   align-items: center;

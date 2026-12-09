@@ -73,53 +73,120 @@ export const portfolioV2Locales = {
           role: 'Product Designer Sênior',
           start: 'Abr 2026',
           end: 'Atual',
-          desc: 'Atuação via contrato terceiro nas frentes da Porto Bank com foco em Soluções Imobiliárias B2B e no produto Aluguel Garantido, estruturando e evidenciando valor para engajar corretores na oferta aos clientes. Liderei entrevistas com usuários para validar a jornada de contratação e realizo ajustes contínuos nos fluxos a partir de feedbacks reais.'
+          bullets: [
+            {
+              label: 'Aluguel Garantido (Soluções Imobiliárias B2B)',
+              text: 'Atuação via contrato terceiro nas frentes da Porto Bank, estruturando e evidenciando valor do produto para engajar corretores e parceiros na oferta aos seus clientes.'
+            },
+            {
+              label: 'Pesquisa e Jornada de Contratação',
+              text: 'Liderança de entrevistas com usuários para validar e evoluir a jornada de contratação dentro do ecossistema B2B.'
+            },
+            {
+              label: 'Evolução Contínua nos Sites de Soluções Imobiliárias',
+              text: 'Execução paralela de ajustes pontuais e melhorias de usabilidade nos fluxos digitais com base direta em feedbacks reais de usuários.'
+            }
+          ]
         },
         {
           company: 'Entain (SportingBet)',
           role: 'Product Designer Especialista',
           start: 'Ago 2024',
           end: 'Jan 2026',
-          desc: 'Tropicalizei a plataforma global da SportingBet para o mercado brasileiro. Fui um dos responsáveis pelo design do KYC e Onboarding que garantiu a primeira homologação governamental de uma casa de apostas no Brasil, equilibrando compliance regulatório com UX de alta conversão.',
+          bullets: [
+            {
+              label: 'Conformidade e UX',
+              text: 'Atuei na migração e validação legal das plataformas SportingBet e Betboo para o mercado brasileiro, garantindo aderência total à legislação local e o marco de serem as primeiras casas de apostas regularizadas no Brasil.'
+            },
+            {
+              label: 'Retenção e Engajamento',
+              text: 'Otimização da experiência na área de Cassino e usuários VIPs, focando na fidelização e impulsionando o crescimento da marca em solo brasileiro.'
+            }
+          ],
           link: '/pt-br/cases/sportingbet'
         },
         {
-          company: 'Vivo (Telefônica)',
+          company: 'Vivo (Telefônica Brasil)',
           role: 'Product Designer Especialista',
           start: 'Mar 2023',
           end: 'Jun 2024',
-          desc: 'Fui um dos fundadores do design da Vivo Fintech e responsável pelos produtos de cartão de crédito, seguros e conta digital. Construímos o VivoPay do zero! Atuei como ponte de UX na integração Vivo + Itaú e desenhei jornadas de confiança seguindo a LGPD.',
+          bullets: [
+            {
+              label: 'Infraestrutura Fintech',
+              text: 'Liderança no design da área de fintech, incluindo a criação da conta digital VivoPay e integração com o sistema PIX seguindo as normas do Banco Central e LGPD.'
+            },
+            {
+              label: 'Cartões de Crédito',
+              text: 'Definição da estratégia de design para o lançamento da nova área de cartões, criando interfaces intuitivas para o aplicativo e portal do cliente em conjunto com o Banco Itaú.'
+            }
+          ],
           link: '/pt-br/cases/vivo-pay'
         },
         {
-          company: 'Bradesco',
+          company: 'Banco Bradesco',
           role: 'Product Designer Sênior',
           start: 'Dez 2022',
-          end: 'Fev 2023',
-          desc: 'Projeto pontual via terceirizada. Liderei o redesign do Autoline, ferramenta B2B de financiamento de veículos para revendedoras, simplificando fichas cadastrais complexas sem comprometer o compliance bancário.',
+          end: 'Mar 2023',
+          bullets: [
+            {
+              label: 'Foco B2B e Eficiência',
+              text: 'Otimização da experiência do vendedor em lojas de veículos, agilizando o processo de contratação de financiamento sem abrir mão das normas bancárias.'
+            },
+            {
+              label: 'Mentoria Técnica',
+              text: 'Mentoria de designers juniores durante o desenvolvimento da plataforma Autoline, preservando a consistência e identidade da marca.'
+            }
+          ],
           link: '/pt-br/cases/bradesco'
         },
         {
           company: 'Gen (General Shopping)',
           role: 'Product Designer Sênior',
-          start: 'Jul 2022',
+          start: 'Jun 2022',
           end: 'Dez 2022',
-          desc: 'Liderei o rebranding da plataforma B2B de gestão para lojistas. Introduzi e padronizei o Ant Design System, conduzi pesquisa com lojistas para eliminar gargalos operacionais e colaborei com engenharia para adoção escalável.'
+          bullets: [
+            {
+              label: 'Rebranding & UX B2B',
+              text: 'Liderei o rebranding da plataforma de gestão para lojistas, entregando um sistema mais robusto e simples de operar no dia a dia.'
+            },
+            {
+              label: 'Eficiência Operacional',
+              text: 'Reduzi tempo e custos do processo de design com a padronização de componentes (Ant Design System), garantindo adoção total pela equipe técnica e stakeholders.'
+            }
+          ]
         },
         {
           company: 'TradersClub (TC)',
-          role: 'Product Designer Pleno',
+          role: 'Product Designer Pleno · Front-End Especialista',
           start: 'Mar 2021',
           end: 'Jun 2022',
-          desc: 'Atuação híbrida (design + código React): construí o Design System para B2B e B2C e desenvolvi um sistema de automação que reduziu o tempo de criação de relatórios de semanas para apenas 15 minutos.',
+          bullets: [
+            {
+              label: 'Automação de Impacto',
+              text: 'Criação da área B2B da empresa, desenvolvendo um sistema que reduziu o tempo de criação de relatórios de investimentos de semanas para apenas 30 minutos.'
+            },
+            {
+              label: 'Escalabilidade',
+              text: 'Construção e manutenção do Design System em React, segmentando arquiteturas B2B e B2C para garantir padronização.'
+            }
+          ],
           link: '/pt-br/cases/traders-club'
         },
         {
           company: 'Rede Globo',
-          role: 'Product Designer Jr · Front-end Especialista',
+          role: 'Product Designer · Front-End Especialista',
           start: 'Mar 2017',
           end: 'Set 2020',
-          desc: 'Onde migrei para a área. Trabalhei na intersecção entre design e front-end para G1, GE, GShow e Globo.com. Criei os formatos Parallax e FlyCarpet, adotados pelo Google como padrão de mercado, com aumento de 20% no CTR via design orientado por dados.'
+          bullets: [
+            {
+              label: 'Performance e Conversão',
+              text: 'Desenvolvimento de templates publicitários orientados a dados para G1, GE, GShow e Globo.com, gerando inovação e adequação ao mercado AdTech (+20% CTR).'
+            },
+            {
+              label: 'Inovação Técnica',
+              text: 'Criação dos formatos publicitários Parallax e FlyCarpet, posteriormente comercializados e adotados pelo Google como padrão de mercado.'
+            }
+          ]
         }
       ]
     },
@@ -199,53 +266,120 @@ export const portfolioV2Locales = {
           role: 'Senior Product Designer',
           start: 'Apr 2026',
           end: 'Present',
-          desc: 'Working as a contractor across Porto Bank initiatives focused on B2B Real Estate Solutions and the Aluguel Garantido (Guaranteed Rent) product, structuring and demonstrating clear value so brokers actively offer it to clients. Led user interviews to validate the contracting journey while shipping continuous UX improvements driven by real feedback.'
+          bullets: [
+            {
+              label: 'Aluguel Garantido (B2B Real Estate Solutions)',
+              text: 'Working as a contractor across Porto Bank initiatives, structuring and demonstrating clear product value so brokers and partners actively offer it to clients.'
+            },
+            {
+              label: 'Research & Contracting Journey',
+              text: 'Led user interviews to validate and evolve the B2B contracting journey.'
+            },
+            {
+              label: 'Continuous Real Estate Platform Improvements',
+              text: 'Shipping targeted usability improvements across Real Estate Solutions web flows driven directly by real user feedback.'
+            }
+          ]
         },
         {
           company: 'Entain (SportingBet)',
           role: 'Staff / Lead Product Designer',
           start: 'Aug 2024',
           end: 'Jan 2026',
-          desc: 'Localized SportingBet’s global platform for the Brazilian market. Co-led the KYC and Onboarding experience that secured the first official federal operating license for a betting platform in Brazil, balancing strict compliance with high-conversion UX.',
+          bullets: [
+            {
+              label: 'Compliance & UX',
+              text: 'Led the Brazilian localization and legal validation of SportingBet and Betboo, securing full compliance and the milestone of the first federally licensed betting platforms in Brazil.'
+            },
+            {
+              label: 'Retention & Engagement',
+              text: 'Optimized Casino and VIP journeys, driving user loyalty and accelerating brand consolidation in Brazil.'
+            }
+          ],
           link: '/en/cases/sportingbet'
         },
         {
-          company: 'Vivo (Telefônica)',
+          company: 'Vivo (Telefônica Brasil)',
           role: 'Specialist Product Designer',
           start: 'Mar 2023',
           end: 'Jun 2024',
-          desc: 'Founding designer of Vivo Fintech, responsible for credit card, insurance, and digital account products. Built VivoPay from scratch, bridging UX across Vivo + Banco Itaú and designing trust-first journeys under LGPD.',
+          bullets: [
+            {
+              label: 'Fintech Infrastructure',
+              text: 'Design leadership across Vivo Fintech, including building the VivoPay digital account and PIX integration under Central Bank and LGPD standards.'
+            },
+            {
+              label: 'Credit Cards',
+              text: 'Defined the design strategy for the credit card launch, crafting intuitive app and web experiences in partnership with Banco Itaú.'
+            }
+          ],
           link: '/en/cases/vivo-pay'
         },
         {
-          company: 'Bradesco',
+          company: 'Banco Bradesco',
           role: 'Senior Product Designer',
           start: 'Dec 2022',
-          end: 'Feb 2023',
-          desc: 'Led the redesign of Autoline, a B2B automotive financing tool for dealerships, simplifying complex registration forms without compromising banking compliance.',
+          end: 'Mar 2023',
+          bullets: [
+            {
+              label: 'B2B Focus & Efficiency',
+              text: 'Streamlined the dealership salesperson workflow, accelerating automotive financing applications without compromising banking compliance.'
+            },
+            {
+              label: 'Technical Mentorship',
+              text: 'Mentored junior designers throughout the Autoline platform redesign while preserving brand consistency.'
+            }
+          ],
           link: '/en/cases/bradesco'
         },
         {
           company: 'Gen (General Shopping)',
           role: 'Senior Product Designer',
-          start: 'Jul 2022',
+          start: 'Jun 2022',
           end: 'Dec 2022',
-          desc: 'Led the rebranding of the B2B merchant management platform. Introduced and standardized Ant Design System, ran field research with store owners to eliminate operational bottlenecks, and partnered with engineering for scalable adoption.'
+          bullets: [
+            {
+              label: 'Rebranding & B2B UX',
+              text: 'Led the merchant management platform rebranding, delivering a more robust yet simpler daily workflow.'
+            },
+            {
+              label: 'Operational Efficiency',
+              text: 'Cut design time and costs by standardizing components (Ant Design System), achieving full adoption across engineering and stakeholders.'
+            }
+          ]
         },
         {
           company: 'TradersClub (TC)',
-          role: 'Product Designer',
+          role: 'Product Designer · Front-End Specialist',
           start: 'Mar 2021',
           end: 'Jun 2022',
-          desc: 'Hybrid role (design + React engineering): built the B2B and B2C Design System and created an automation workflow that cut fund report generation from weeks down to 15 minutes.',
+          bullets: [
+            {
+              label: 'High-Impact Automation',
+              text: 'Helped establish the B2B business unit, creating an automation workflow that cut fund report generation from weeks down to 30 minutes.'
+            },
+            {
+              label: 'Scalability',
+              text: 'Built and maintained the React Design System, segmenting B2B and B2C architectures for consistent scaling.'
+            }
+          ],
           link: '/en/cases/traders-club'
         },
         {
           company: 'Rede Globo',
-          role: 'Product Designer · Front-end Specialist',
+          role: 'Product Designer · Front-End Specialist',
           start: 'Mar 2017',
           end: 'Sep 2020',
-          desc: 'Worked at the intersection of design and front-end for G1, GE, GShow, and Globo.com. Created the Parallax and FlyCarpet formats, adopted by Google as industry standards, driving a +20% CTR lift through data-informed design.'
+          bullets: [
+            {
+              label: 'Performance & Conversion',
+              text: 'Built data-driven ad templates for G1, GE, GShow, and Globo.com, elevating AdTech innovation (+20% CTR lift).'
+            },
+            {
+              label: 'Technical Innovation',
+              text: 'Created the Parallax and FlyCarpet ad formats, later commercialized and adopted by Google as industry standards.'
+            }
+          ]
         }
       ]
     },
@@ -325,53 +459,120 @@ export const portfolioV2Locales = {
           role: 'Product Designer Senior',
           start: 'Abr 2026',
           end: 'Actualidad',
-          desc: 'Actuando mediante contrato externo en las iniciativas de Porto Bank con foco en Soluciones Inmobiliarias B2B y el producto Aluguel Garantido, evidenciando valor para que los corredores ofrezcan la solución a sus clientes. Lideré entrevistas con usuarios para validar la jornada de contratación y realizo mejoras continuas basadas en feedback real.'
+          bullets: [
+            {
+              label: 'Aluguel Garantido (Soluciones Inmobiliarias B2B)',
+              text: 'Actuación mediante contrato externo en las iniciativas de Porto Bank, estructurando y evidenciando valor para que los corredores ofrezcan la solución a sus clientes.'
+            },
+            {
+              label: 'Investigación y Jornada de Contratación',
+              text: 'Liderazgo de entrevistas con usuarios para validar y evolucionar la jornada de contratación dentro del ecosistema B2B.'
+            },
+            {
+              label: 'Mejora Continua en Soluciones Inmobiliarias',
+              text: 'Ejecución paralela de ajustes puntuales y mejoras de usabilidad en los flujos digitales basados en feedback real de usuarios.'
+            }
+          ]
         },
         {
           company: 'Entain (SportingBet)',
           role: 'Product Designer Especialista',
           start: 'Ago 2024',
           end: 'Ene 2026',
-          desc: 'Tropicalicé la plataforma global de SportingBet para el mercado brasileño. Fui uno de los responsables del diseño de KYC y Onboarding que garantizó la primera licencia oficial del gobierno en Brasil, equilibrando compliance con alta conversión.',
+          bullets: [
+            {
+              label: 'Conformidad y UX',
+              text: 'Participé en la migración y validación legal de SportingBet y Betboo para Brasil, logrando total adherencia regulatoria y el hito de ser las primeras plataformas licenciadas.'
+            },
+            {
+              label: 'Retención y Engagement',
+              text: 'Optimización de la experiencia en Casino y usuarios VIP, impulsando la fidelización y consolidación de la marca.'
+            }
+          ],
           link: '/es/cases/sportingbet'
         },
         {
-          company: 'Vivo (Telefônica)',
+          company: 'Vivo (Telefônica Brasil)',
           role: 'Product Designer Especialista',
           start: 'Mar 2023',
           end: 'Jun 2024',
-          desc: 'Uno de los fundadores del diseño de Vivo Fintech, responsable por tarjeta de crédito, seguros y cuenta digital. Construimos VivoPay desde cero, actuando como puente de UX entre Vivo e Itaú bajo normas LGPD.',
+          bullets: [
+            {
+              label: 'Infraestructura Fintech',
+              text: 'Liderazgo de diseño en el área fintech, incluyendo la cuenta digital VivoPay e integración con PIX bajo normas del Banco Central y LGPD.'
+            },
+            {
+              label: 'Tarjetas de Crédito',
+              text: 'Estrategia de diseño para el lanzamiento de tarjetas, creando interfaces intuitivas para la app y portal junto al Banco Itaú.'
+            }
+          ],
           link: '/es/cases/vivo-pay'
         },
         {
-          company: 'Bradesco',
+          company: 'Banco Bradesco',
           role: 'Product Designer Senior',
           start: 'Dic 2022',
-          end: 'Feb 2023',
-          desc: 'Lideré el rediseño de Autoline, herramienta B2B de financiamiento automotriz para concesionarias, simplificando formularios complejos sin comprometer el compliance bancario.',
+          end: 'Mar 2023',
+          bullets: [
+            {
+              label: 'Foco B2B y Eficiencia',
+              text: 'Optimización del flujo del vendedor en concesionarias, agilizando la contratación de financiamiento sin perder cumplimiento bancario.'
+            },
+            {
+              label: 'Mentoría Técnica',
+              text: 'Mentoría a diseñadores junior durante la evolución de la plataforma Autoline, preservando la identidad de marca.'
+            }
+          ],
           link: '/es/cases/bradesco'
         },
         {
           company: 'Gen (General Shopping)',
           role: 'Product Designer Senior',
-          start: 'Jul 2022',
+          start: 'Jun 2022',
           end: 'Dic 2022',
-          desc: 'Lideré el rebranding de la plataforma B2B de gestión para locatarios. Estandaricé Ant Design System e investigué con usuarios para eliminar cuellos de botella operativos.'
+          bullets: [
+            {
+              label: 'Rebranding & UX B2B',
+              text: 'Lideré el rebranding de la plataforma para locatarios, entregando un sistema más robusto y simple de operar.'
+            },
+            {
+              label: 'Eficiencia Operativa',
+              text: 'Reduje tiempos y costos estandarizando componentes con Ant Design System, logrando adopción total por ingeniería y stakeholders.'
+            }
+          ]
         },
         {
           company: 'TradersClub (TC)',
-          role: 'Product Designer',
+          role: 'Product Designer Pleno · Front-End Especialista',
           start: 'Mar 2021',
           end: 'Jun 2022',
-          desc: 'Rol híbrido (diseño + React): construí el Design System B2B/B2C y desarrollé un sistema de automatización que redujo la creación de reportes de semanas a solo 15 minutos.',
+          bullets: [
+            {
+              label: 'Automatización de Impacto',
+              text: 'Creación del área B2B desarrollando un sistema que redujo la generación de reportes de inversión de semanas a solo 30 minutos.'
+            },
+            {
+              label: 'Escalabilidad',
+              text: 'Construcción y mantenimiento del Design System en React, segmentando arquitecturas B2B y B2C.'
+            }
+          ],
           link: '/es/cases/traders-club'
         },
         {
           company: 'Rede Globo',
-          role: 'Product Designer · Front-end Especialista',
+          role: 'Product Designer · Front-End Especialista',
           start: 'Mar 2017',
           end: 'Sep 2020',
-          desc: 'Trabajé en la intersección entre diseño y front-end para G1, GE, GShow y Globo.com. Creé los formatos Parallax y FlyCarpet, adoptados por Google como estándar de mercado (+20% CTR).'
+          bullets: [
+            {
+              label: 'Performance y Conversión',
+              text: 'Desarrollo de plantillas publicitarias para G1, GE, GShow y Globo.com (+20% CTR).'
+            },
+            {
+              label: 'Innovación Técnica',
+              text: 'Creación de los formatos Parallax y FlyCarpet, posteriormente comercializados por Google como estándar de mercado.'
+            }
+          ]
         }
       ]
     },

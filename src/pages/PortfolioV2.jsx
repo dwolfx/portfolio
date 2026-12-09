@@ -478,7 +478,17 @@ const PortfolioV2 = () => {
                     <h3 className="v2-timeline-company">{item.company}</h3>
                     <span className="v2-timeline-role">{item.role}</span>
                   </div>
-                  <p className="v2-timeline-desc">{item.desc}</p>
+                  {item.bullets ? (
+                    <ul className="v2-timeline-bullets">
+                      {item.bullets.map((b) => (
+                        <li key={b.label} className="v2-timeline-bullet-item">
+                          <strong>{b.label}:</strong> {b.text}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="v2-timeline-desc">{item.desc}</p>
+                  )}
                   {item.link && (
                     <button
                       type="button"
