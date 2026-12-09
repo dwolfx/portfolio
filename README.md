@@ -65,7 +65,11 @@ npm test
 ---
 
 ## To-Do Mapeado
-- [ ] **Hero / Primeira Seção:** Revisitar e restaurar o detalhe visual do `VM` da versão inicial da primeira seção conforme alinhado.
+- [ ] **[P0] Case Porto Seguro + Currículo (CV):** Montar o estudo de caso completo da **Porto Seguro** (e atualizar a Home/Experiência) junto com os novos PDFs de currículo (`PT-BR`, `EN`, `ES`) contemplando a atuação na Porto.
+- [ ] **[P1] Novo Case Corporativo — Rede Globo:** Criar a página completa de estudo de caso da **Rede Globo** (G1, GE, GShow, Globo.com, formatos Parallax & FlyCarpet, +20% CTR) e tirar de *Em produção*.
+- [ ] **[P2] Novo Case Autoral — CV-Fácil:** Mover o **CV-Fácil** de *Em produção* para a seção **Produtos Autorais & Lab** (`02B`), criar a página completa do case e traduzir para `PT-BR / EN / ES`.
+- [ ] **[P3] Refinamento dos Cases Autorais:** Enriquecer textos, profundidade de produto, métricas e prints de **Vocalis** e **Amazin Trages a Rigor** (e subir o novo **CONSAgrado** já atualizado localmente).
+- [ ] **[P4] Hero / Primeira Seção:** Revisitar e restaurar o detalhe visual do `VM` da versão inicial da primeira seção conforme alinhado.
 
 ---
 

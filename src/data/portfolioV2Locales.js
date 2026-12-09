@@ -25,9 +25,9 @@ export const portfolioV2Locales = {
       role: 'SENIOR PRODUCT DESIGNER · FRONT-END ENGINEER',
       location: 'SÃO PAULO / BELO HORIZONTE — BR',
       lead: 'Entendo problemas e crio produtos feitos para pessoas reais.',
-      subPrefix: 'Com passagens por ',
-      subHighlight: 'Entain, Rede Globo, Vivo e Bradesco',
-      subSuffix: ', uno visão estratégica, pesquisa e engenharia de front-end para acelerar entrega de valor.',
+      subPrefix: 'Atuando hoje na ',
+      subHighlight: 'Porto Bank (Porto Seguro)',
+      subSuffix: ' e com passagens por Entain, Rede Globo, Vivo e Bradesco, uno visão estratégica, pesquisa e engenharia de front-end para acelerar entrega de valor.',
       cvLabel: 'Baixar Currículo',
       cvFile: '/Victor-Morais-ptbr.pdf',
       spotlightEyebrow: 'DESTAQUE · 01',
@@ -68,6 +68,13 @@ export const portfolioV2Locales = {
       title: 'Histórico Profissional',
       viewCase: 'Ver case completo',
       items: [
+        {
+          company: 'Porto Bank (Porto Seguro)',
+          role: 'Product Designer Sênior',
+          start: 'Abr 2026',
+          end: 'Atual',
+          desc: 'Atuação via contrato terceiro nas frentes da Porto Bank com foco em Soluções Imobiliárias B2B e no produto Aluguel Garantido, estruturando e evidenciando valor para engajar corretores na oferta aos clientes. Liderei entrevistas com usuários para validar a jornada de contratação e realizo ajustes contínuos nos fluxos a partir de feedbacks reais.'
+        },
         {
           company: 'Entain (SportingBet)',
           role: 'Product Designer Especialista',
@@ -144,9 +151,9 @@ export const portfolioV2Locales = {
       role: 'SENIOR PRODUCT DESIGNER · FRONT-END ENGINEER',
       location: 'SÃO PAULO / BELO HORIZONTE — BR',
       lead: 'I understand problems and build products made for real people.',
-      subPrefix: 'Having worked at ',
-      subHighlight: 'Entain, Rede Globo, Vivo, and Bradesco',
-      subSuffix: ', I combine strategic vision, research, and front-end engineering to accelerate value delivery.',
+      subPrefix: 'Currently at ',
+      subHighlight: 'Porto Bank (Porto Seguro)',
+      subSuffix: ', with previous experience at Entain, Rede Globo, Vivo, and Bradesco, I combine strategic vision, research, and front-end engineering to accelerate value delivery.',
       cvLabel: 'Download Resume',
       cvFile: '/Victor-Morais-en.pdf',
       spotlightEyebrow: 'FEATURED · 01',
@@ -187,6 +194,13 @@ export const portfolioV2Locales = {
       title: 'Professional History',
       viewCase: 'View full case',
       items: [
+        {
+          company: 'Porto Bank (Porto Seguro)',
+          role: 'Senior Product Designer',
+          start: 'Apr 2026',
+          end: 'Present',
+          desc: 'Working as a contractor across Porto Bank initiatives focused on B2B Real Estate Solutions and the Aluguel Garantido (Guaranteed Rent) product, structuring and demonstrating clear value so brokers actively offer it to clients. Led user interviews to validate the contracting journey while shipping continuous UX improvements driven by real feedback.'
+        },
         {
           company: 'Entain (SportingBet)',
           role: 'Staff / Lead Product Designer',
@@ -263,9 +277,9 @@ export const portfolioV2Locales = {
       role: 'SENIOR PRODUCT DESIGNER · FRONT-END ENGINEER',
       location: 'SÃO PAULO / BELO HORIZONTE — BR',
       lead: 'Entiendo problemas y creo productos hechos para personas reales.',
-      subPrefix: 'Con trayectoria en ',
-      subHighlight: 'Entain, Rede Globo, Vivo y Bradesco',
-      subSuffix: ', combino visión estratégica, investigación e ingeniería front-end para acelerar la entrega de valor.',
+      subPrefix: 'Actualmente en ',
+      subHighlight: 'Porto Bank (Porto Seguro)',
+      subSuffix: ', con trayectoria en Entain, Rede Globo, Vivo y Bradesco, combino visión estratégica, investigación e ingeniería front-end para acelerar la entrega de valor.',
       cvLabel: 'Descargar CV',
       cvFile: '/Victor-Morais-es.pdf',
       spotlightEyebrow: 'DESTACADO · 01',
@@ -306,6 +320,13 @@ export const portfolioV2Locales = {
       title: 'Historial Profesional',
       viewCase: 'Ver caso completo',
       items: [
+        {
+          company: 'Porto Bank (Porto Seguro)',
+          role: 'Product Designer Senior',
+          start: 'Abr 2026',
+          end: 'Actualidad',
+          desc: 'Actuando mediante contrato externo en las iniciativas de Porto Bank con foco en Soluciones Inmobiliarias B2B y el producto Aluguel Garantido, evidenciando valor para que los corredores ofrezcan la solución a sus clientes. Lideré entrevistas con usuarios para validar la jornada de contratación y realizo mejoras continuas basadas en feedback real.'
+        },
         {
           company: 'Entain (SportingBet)',
           role: 'Product Designer Especialista',
